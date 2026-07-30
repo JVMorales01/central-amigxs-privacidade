@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Central Amigxs</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65; max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+  }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.25rem; }
+  .sub { opacity: .7; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid rgba(128,128,128,.3); vertical-align: top; }
+  th { font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; opacity: .75; }
+  code { background: rgba(128,128,128,.15); padding: .1rem .3rem; border-radius: .25rem; }
+  footer { margin-top: 3rem; font-size: .9rem; opacity: .7; }
+</style>
+</head>
+<body>
+
+<h1>Política de Privacidade</h1>
+<p class="sub">Central Amigxs — atualizada em 30 de julho de 2026</p>
+
+<p>
+  O <strong>Central Amigxs</strong> é um aplicativo de jogos para jogar presencialmente com
+  amigos. Esta política descreve, em português claro, exatamente quais dados o app trata.
+  Não há anúncios, não há rastreadores de terceiros, não há análise de comportamento e
+  nenhum dado é vendido ou usado para publicidade.
+</p>
+
+<h2>Você não cria conta</h2>
+<p>
+  O app <strong>não pede e-mail, senha, telefone ou qualquer cadastro</strong>. Ao abrir um
+  jogo online, o aparelho recebe um identificador anônimo gerado automaticamente, que serve
+  só para o servidor saber quais salas são suas. Esse identificador não é ligado à sua
+  identidade e não permite que o app saiba quem você é.
+</p>
+
+<h2>O que é tratado</h2>
+<table>
+  <tr><th>Dado</th><th>Para quê</th><th>Onde fica</th></tr>
+  <tr>
+    <td>Identificador anônimo do aparelho</td>
+    <td>Saber a quem pertence cada sala e o que cada pessoa pode ver</td>
+    <td>Servidor (Supabase) e no aparelho</td>
+  </tr>
+  <tr>
+    <td>Apelido que você digita ao entrar numa sala</td>
+    <td>Mostrar seu nome para o resto do grupo</td>
+    <td>Servidor, enquanto a sala existir</td>
+  </tr>
+  <tr>
+    <td>Conteúdo do jogo: palavras do Papelitos, sugestões de personagem do “Quem sou eu?”</td>
+    <td>Fazer o jogo funcionar</td>
+    <td>Servidor, enquanto a sala existir</td>
+  </tr>
+  <tr>
+    <td>Locais e pacotes personalizados do Spyfall</td>
+    <td>Guardar suas listas entre partidas</td>
+    <td><strong>Só no seu aparelho</strong></td>
+  </tr>
+  <tr>
+    <td>Tema que você digita em “Criar versão com IA”</td>
+    <td>Gerar um pacote de locais sobre esse tema</td>
+    <td>Enviado para processamento e <strong>não armazenado</strong></td>
+  </tr>
+  <tr>
+    <td>Contagem de usos da IA (identificador + data)</td>
+    <td>Aplicar o limite diário e evitar abuso de custo</td>
+    <td>Servidor. <strong>O texto do tema não é guardado</strong></td>
+  </tr>
+</table>
+
+<h2>O que o app NÃO acessa</h2>
+<p>
+  Localização, contatos, câmera, microfone, fotos, agenda, dados de pagamento, histórico de
+  navegação ou qualquer identificador de publicidade. O app não pede essas permissões.
+</p>
+
+<h2>Com quem os dados são compartilhados</h2>
+<p>
+  Apenas com dois provedores de infraestrutura, e só no mínimo necessário para o app
+  funcionar:
+</p>
+<ul>
+  <li><strong>Supabase</strong> — hospeda o banco de dados das salas.</li>
+  <li>
+    <strong>Anthropic</strong> — recebe <em>somente</em> o tema que você digita ao pedir um
+    pacote gerado por IA, para devolver a lista de locais. Nada mais do seu jogo é enviado.
+  </li>
+</ul>
+<p>Não há venda, aluguel ou troca de dados com terceiros.</p>
+
+<h2>Por quanto tempo os dados ficam</h2>
+<p>
+  Os dados de uma sala existem enquanto a sala existir. Ao <strong>sair da sala</strong>, seu
+  registro é removido dela; quando a <strong>última pessoa sai, a sala é apagada</strong> com
+  todo o seu conteúdo. Os dados guardados apenas no aparelho (seus locais personalizados)
+  somem ao desinstalar o app.
+</p>
+
+<h2>Seus direitos (LGPD)</h2>
+<p>
+  Você pode pedir confirmação, acesso, correção ou exclusão dos dados associados ao seu
+  identificador, além da revogação do consentimento, escrevendo para o contato abaixo.
+  Informe o identificador anônimo ou descreva a sala para que possamos localizar o registro.
+</p>
+
+<h2>Crianças</h2>
+<p>
+  O app não é direcionado a menores de 13 anos e não coleta intencionalmente dados dessa
+  faixa etária.
+</p>
+
+<h2>Segurança</h2>
+<p>
+  O acesso aos dados é controlado no servidor por regras por linha: cada aparelho só enxerga
+  o que a partida permite — por exemplo, no “Quem sou eu?” o servidor nunca envia ao seu
+  aparelho o personagem designado a você, e no Papelitos ninguém recebe as palavras escritas
+  por outra pessoa.
+</p>
+
+<h2>Mudanças</h2>
+<p>
+  Se esta política mudar, a data no topo será atualizada.
+</p>
+
+<h2>Contato</h2>
+<p>
+  Dúvidas ou pedidos relativos a dados:
+  <a href="mailto:moralesjoaovitor@gmail.com">moralesjoaovitor@gmail.com</a>
+</p>
+
+<footer>Central Amigxs · desenvolvido por João Vitor Morales</footer>
+
+</body>
+</html>
